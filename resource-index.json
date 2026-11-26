@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "doubanId": "35633163",
+      "title": "莲花楼",
+      "year": "2023",
+      "form": "Series",
+      "expectedEpisodes": 40,
+      "verifiedAt": "2026-11-07",
+      "verification": "anonymous-directory-and-episode-names-only",
+      "shares": [
+        {
+          "url": "https://pan.quark.cn/s/0e754c73c93e",
+          "directory": [
+            "莲丨花丨楼 4K 无水印无内嵌 "
+          ],
+          "sourcePage": "https://www.bilibili.com/opus/972196002472656936"
+        },
+        {
+          "url": "https://pan.quark.cn/s/cf8bf4b2a13d",
+          "directory": [
+            " 莲花楼（2023）4K",
+            "4K"
+          ],
+          "sourcePage": "https://www.wangpansousuo.com/"
+        },
+        {
+          "url": "https://pan.quark.cn/s/bf121f11154c",
+          "directory": [
+            "莲花楼(1)",
+            "4K"
+          ],
+          "sourcePage": "https://www.baidu.com/"
+        }
+      ]
+    },
+    {
+      "doubanId": "36449295",
+      "title": "兰香如故",
+      "year": "2026",
+      "form": "Series",
+      "expectedEpisodes": 47,
+      "verifiedAt": "2026-11-26",
+      "verification": "anonymous-directory-episode-coverage-and-video-metadata",
+      "shares": [
+        {
+          "url": "https://pan.quark.cn/s/5aaef0ac0add",
+          "directory": [
+            "llllllxxxrrgggggggggggggggg2222222222222222222"
+          ],
+          "sourcePage": "https://www.zaodianying.com/?p=19838"
+        },
+        {
+          "url": "https://pan.quark.cn/s/7669382bab0b",
+          "directory": [
+            "Lan.丨稥……"
+          ],
+          "sourcePage": "https://linux.do/t/topic/2901187"
+        }
+      ]
+    }
+  ]
+}
